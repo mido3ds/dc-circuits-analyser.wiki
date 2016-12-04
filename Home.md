@@ -1,3 +1,2 @@
-# Welcome to the Circuits-Project wiki!
-***
+### Welcome to the Circuits-Project wiki!
 
